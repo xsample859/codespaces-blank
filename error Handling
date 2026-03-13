@@ -1,0 +1,40 @@
+# 1. Syntax Error
+" How we write code. The symbols, characters, ets"
+"Syntax Errors= the compter detected an issue with we wrote"
+"so code"
+# 2. Type Error
+" type = means data type " 
+" type error just means data type error" 
+" Type error means that there is an issue with our data type" 
+
+print("i am + 4 + year old")
+print("23 + 45")
+# 3. Name Error
+"name error usually is reserved for variables. these occur when"
+"you do not define a variable or function"
+a = 1 
+b = 2
+c = a + b 
+a = b = c
+
+# 4. Indetation Error 
+" An issue that occur when you do not ident AFTER"
+"making a function"
+
+def runcode():
+    print("do something")
+    print ("do somrthing else ...")
+
+
+runcode():
+
+
+# 5. Steps to fixing error
+#1. Read the arror. Do not overwhelmed. There 
+
+
+
+
+
+
+
